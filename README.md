@@ -22,7 +22,7 @@ A web-based study room platform built to support collaborative learning with fea
 ## ⚙️ Setup
 1. Clone the repo
 ```bash
-git clone https://github.com/ms-samiksha/syncora.git
+git clone https://github.com/kirthisaloni/syncora.git
 cd syncora
 Configure Firebase
 Update your Firebase config inside:
